@@ -1,0 +1,26 @@
+{
+  "pages": {
+    "/_not-found/page": [
+      "static/chunks/webpack-45e39c662d5f6252.js",
+      "static/chunks/4bd1b696-cf72ae8a39fa05aa.js",
+      "static/chunks/964-05defa3e0b8af640.js",
+      "static/chunks/main-app-80318cafdf4f73ba.js",
+      "static/chunks/app/_not-found/page-4ab9ce89596317e2.js"
+    ],
+    "/layout": [
+      "static/chunks/webpack-45e39c662d5f6252.js",
+      "static/chunks/4bd1b696-cf72ae8a39fa05aa.js",
+      "static/chunks/964-05defa3e0b8af640.js",
+      "static/chunks/main-app-80318cafdf4f73ba.js",
+      "static/css/1616796dd562eafe.css",
+      "static/chunks/app/layout-28e7489649473550.js"
+    ],
+    "/page": [
+      "static/chunks/webpack-45e39c662d5f6252.js",
+      "static/chunks/4bd1b696-cf72ae8a39fa05aa.js",
+      "static/chunks/964-05defa3e0b8af640.js",
+      "static/chunks/main-app-80318cafdf4f73ba.js",
+      "static/chunks/app/page-d82c40e88b65df32.js"
+    ]
+  }
+}
